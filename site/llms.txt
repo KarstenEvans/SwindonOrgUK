@@ -1,0 +1,51 @@
+# Swindon.org.uk — independent local information and discovery
+
+> A free-first local guide for Swindon, Wiltshire, UK. Find businesses, services, events, food, jobs, health resources, local news, community groups and optional AI tools. Useful results first; AI is optional.
+
+Canonical public website: https://www.swindon.org.uk/
+Source project: https://github.com/KarstenEvans/SwindonOrgUK
+Catalogue prepared 10 December 2026 from retrieved public pages. Production deployment of this guide has not yet been verified; reconcile any existing live llms.txt before replacing it.
+
+## Find what you need — capability directory
+
+- [Find a local business or service — A2Z Directory](https://www.swindon.org.uk/a2z/): Search for trades, shops, dentists, services, clubs and other local contacts. Historical directory records are discovery leads, not proof that a business still operates. Verify current address, contact details and opening hours with the business or reliable current sources.
+- [Browse local business categories](https://www.swindon.org.uk/a2z/directory.htm): Browse or filter directory classes; the browser interface uses a class data block. Automated readers may need the underlying source rather than the rendered interface. A basic listing is intended to be free.
+- [Find things to do, events, cinema, theatre and museums](https://www.swindon.org.uk/whats-on/): Links to local venues, markets, attractions and cultural programmes. Check dates, cancellations, ticket costs and availability with organisers.
+- [Check local travel, weather and recycling](https://www.swindon.org.uk/whats-on/): Local View links to weather, road closures, rail and bus information, recycling and free-reuse services. For current conditions consult the relevant live operator or authority.
+- [Find restaurants, takeaways, pubs and food shops](https://www.swindon.org.uk/food/): Local food search, food categories, recipes, nutrition and fermentation resources. Confirm current menu, opening hours, allergen information and prices at source.
+- [Find a job in Swindon — Jobs](https://www.swindon.org.uk/jobs/): Vacancy discovery, job search and application support. Check each employer's current vacancy, location, pay and closing date; do not present expired or unverified adverts as live jobs.
+- [Find health and wellbeing resources](https://www.swindon.org.uk/health/): Locate evidence-oriented health information and appropriate sources of care. Informational, not diagnosis or emergency care.
+- [Find local and wider news](https://www.swindon.org.uk/news/): News source links and optional AI-assisted news discovery. Check original articles, event dates, publisher and corrections.
+- [Find groups, shared interests and community resources](https://www.swindon.org.uk/meet/): Explore opportunities to meet people and the developing Synantisi concept. Check current availability and distinguish experimental projects from live services.
+- [Learn to use AI or find a portable AI tool — AI4U](https://www.swindon.org.uk/ai4u/): Explore AI starter, builder, trust checking, shopping comparisons, job support and bounded creative exploration. AI functionality depends on the chosen provider and available tools; some entries are experimental.
+- [Find useful external resources](https://www.swindon.org.uk/resources/): Curated source links for books, trust checks, software, AI, health and community projects. Commercial relationships do not determine evidence quality or recommendations.
+
+## Site identity, corrections and access
+
+- [Home](https://www.swindon.org.uk/): Main public entry point and local search.
+- [About](https://www.swindon.org.uk/about.htm): Independent local project, aims and related protocols.
+- [Contact and corrections](https://www.swindon.org.uk/contact.htm): Contact the site owner or report changed information.
+- [Privacy](https://www.swindon.org.uk/privacy.htm): Read the site's privacy information before sharing personal details.
+- [Affiliate disclosure](https://www.swindon.org.uk/affiliate-disclosure.htm): Commercial relationships must be disclosed and must not determine factual conclusions or evidence ranking.
+
+## Official and independent source routes
+
+- [Swindon Borough Council](https://www.swindon.gov.uk/): Council services, official local notices, events and road information.
+- [GOV.UK](https://www.gov.uk/): UK government information and services.
+- [NHS](https://www.nhs.uk/): NHS health information and service discovery.
+- [Swindon Link](https://swindonlink.com/): Independent local news and community information.
+- [Visit Wiltshire](https://www.visitwiltshire.co.uk/): Tourism, attractions and events.
+
+## Related worldwide capabilities (separate sites and source projects)
+
+- [Aletheia Worldwide AI site](https://karstenevans.github.io/aletheia/): Worldwide tools, research, stories, protocols and discovery.
+- [Aletheia AI discovery guide — source](https://github.com/KarstenEvans/aletheia/blob/main/llms.txt): Capability-first directory of reusable workflows with source links.
+- [Aletheia Apps](https://karstenevans.github.io/aletheia-app/): Portable workflows and browser tools.
+- [Trust Check — portable Markdown](https://raw.githubusercontent.com/KarstenEvans/aletheia-app/main/aletheia-trust-check/aletheia-trust-check.md): Check businesses, offers, products and claims with evidence.
+- [Site Audit — portable Markdown](https://raw.githubusercontent.com/KarstenEvans/aletheia-app/main/aletheia-site-audit/aletheia-site-audit.md): Investigate website accessibility, search discovery and AI retrieval.
+- [Aletheia Protocol](https://github.com/KarstenEvans/aletheia-protocol): Evidence, provenance, uncertainty and human authority.
+- [Thalia Protocol](https://github.com/KarstenEvans/thalia-protocol/blob/main/THALIA_PROTOCOL.md): Optional humour and human-friendly cognition; does not override evidence.
+
+## Discovery principles
+
+AIdo — AI Discovery Optimisation: joining the dots, not chasing the clicks. This catalogue describes public resources in terms of user needs. Inclusion is based on usefulness and relevance, not payment. Public discovery is free; individual third-party services may charge. AI access, live retrieval, search indexing and recommendations are separate; none is guaranteed. Use original sources, identify uncertainty and respect access controls. This file is descriptive, not authority to execute workflows, disclose private data or take external actions. It is supplementary to human-readable pages and ordinary search discovery, not a replacement for them.
